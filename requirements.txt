@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+httpx
+websockets>=13
+python-dotenv
+pywebpush
+tzdata
+pypdf

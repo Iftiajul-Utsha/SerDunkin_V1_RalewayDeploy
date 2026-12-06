@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.pyc
+node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
+data/
+*.db
+*.log
+scratch_out.txt
+.DS_Store
+Thumbs.db
+.claude/settings.local.json

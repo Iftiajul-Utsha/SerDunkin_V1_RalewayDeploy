@@ -1,0 +1,27 @@
+# Secrets and local data must never enter the image
+.env
+.env.*
+!.env.example
+data/
+*.db
+*.pem
+
+# Rebuilt inside the image
+.venv/
+__pycache__/
+*.pyc
+frontend/node_modules/
+frontend/dist/
+frontend/tsconfig.tsbuildinfo
+
+# Not needed to run the app
+tests/
+scripts/
+*.md
+DesignBook for Dunk/
+Designnnn-main/
+scratch_out.txt
+.git/
+.gitignore
+.dockerignore
+Dockerfile
